@@ -5,21 +5,26 @@
 # ///
 """Sync wallpapers from Omarchy into one folder per theme and rebuild README.md.
 
-Mirrors every themes/<theme>/backgrounds/ folder from Omarchy: new wallpapers
-and themes are added, changed ones updated, and ones removed upstream deleted.
+Omarchy ships its theme wallpapers from two repos: the stills from
+omarchy-themes-backgrounds and the intro animations from omarchy-themes-intros,
+each with one <theme>/ folder per theme. This mirrors every theme folder of
+stills: new wallpapers and themes are added, changed ones updated, and ones
+removed upstream deleted. If upstream has no stills at all, it stops without
+changing anything, so a move upstream can't empty this repo.
 WebP files are converted so they work everywhere: lossless or transparent ones
 to PNG, the rest to JPEG. Other formats are copied as they are.
 
-Intro animations (backgrounds/intros/<name>.mp4) go to <theme>/intros/, as in
-Omarchy. Each one animates into the wallpaper of the same name, so it's only
+Intro animations (<theme>/<name>.mp4 in omarchy-themes-intros) go to
+<theme>/intros/, as in Omarchy. Each one animates into the wallpaper of the same name, so it's only
 kept when that wallpaper is here.
 
 Every wallpaper also gets a small JPEG preview in .previews/<theme>/<file>.jpg,
 so apps like oms can show them all without downloading the full pictures. An
 intro's preview (.previews/<theme>/intros/<file>.jpg) is its wallpaper's.
 
-    ./sync.py                 # clones omarchy into a temp dir
-    ./sync.py ~/src/omarchy   # or use an existing checkout
+    ./sync.py                                   # clones both into a temp dir
+    ./sync.py ~/src/omarchy-themes-backgrounds ~/src/omarchy-themes-intros
+                                                # or use existing checkouts
 """
 
 import hashlib
@@ -32,7 +37,8 @@ from pathlib import Path
 
 from PIL import Image
 
-REPO = "https://github.com/omacom/omarchy"
+BACKGROUNDS_REPO = "https://github.com/omacom/omarchy-themes-backgrounds"
+INTROS_REPO = "https://github.com/omacom/omarchy-themes-intros"
 ROOT = Path(__file__).resolve().parent
 # Maps each wallpaper here to the sha256 of the upstream file it was made from,
 # so converted files are only redone when the upstream file changes.
@@ -44,6 +50,7 @@ PREVIEW_SIZE = (1600, 1000)
 PREVIEW_QUALITY = 80
 INTROS = "intros"
 VIDEO_SUFFIXES = {".mp4", ".m4v", ".mov", ".webm", ".mkv"}
+IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 # Display names that don't follow from the folder name.
 NAME_OVERRIDES = {
@@ -121,10 +128,20 @@ def mirror(files, local, prefix, sources, changed):
         changed.add(key)
 
 
-def sync(src):
+def upstream_files(d, suffixes):
+    return sorted(f for f in d.iterdir() if f.is_file() and f.suffix.lower() in suffixes) if d.is_dir() else []
+
+
+def sync(stills_src, intros_src):
     """Mirrors the wallpapers. Returns the "<theme>/<file>" keys it wrote."""
     changed = set()
-    upstream = {d.parent.name: d for d in src.glob("themes/*/backgrounds") if d.is_dir() and any(d.iterdir())}
+    upstream = {
+        d.name: d
+        for d in stills_src.iterdir()
+        if d.is_dir() and not d.name.startswith(".") and upstream_files(d, IMAGE_SUFFIXES)
+    }
+    if not upstream:
+        sys.exit(f"No theme wallpapers found in {stills_src}; has Omarchy moved them? Nothing changed.")
     sources = json.loads(SOURCES.read_text()) if SOURCES.exists() else {}
 
     for local in theme_dirs():
@@ -136,19 +153,15 @@ def sync(src):
         local = ROOT / slug
         local.mkdir(exist_ok=True)
         wanted = {}
-        for f in sorted(backgrounds.iterdir()):
-            if f.is_file():
-                name = output_name(f)
-                if name in wanted:
-                    sys.exit(f"{slug}: {f.name} and {wanted[name].name} both become {name}")
-                wanted[name] = f
+        for f in upstream_files(backgrounds, IMAGE_SUFFIXES):
+            name = output_name(f)
+            if name in wanted:
+                sys.exit(f"{slug}: {f.name} and {wanted[name].name} both become {name}")
+            wanted[name] = f
         mirror(wanted, local, slug, sources, changed)
 
-        upstream_intros = backgrounds / INTROS
         clips = {
-            f.name: f
-            for f in (sorted(upstream_intros.iterdir()) if upstream_intros.is_dir() else [])
-            if f.is_file() and f.suffix.lower() in VIDEO_SUFFIXES and still_of(f, wanted)
+            f.name: f for f in upstream_files(intros_src / slug, VIDEO_SUFFIXES) if still_of(f, wanted)
         }
         if clips:
             mirror(clips, local / INTROS, f"{slug}/{INTROS}", sources, changed)
@@ -205,7 +218,7 @@ def pretty(name):
     return " ".join(w.capitalize() for w in words if w)
 
 
-def readme(commit):
+def readme(commits):
     gallery, total, animations = [], 0, 0
     for d in theme_dirs():
         files = [f.name for f in pictures(d)]
@@ -256,7 +269,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Last synced from Omarchy commit `{commit}`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from {commits}.
 
 ## Credits
 
@@ -264,19 +277,27 @@ The wallpapers come from [Omarchy](https://github.com/omacom/omarchy) and the ar
 """
 
 
-def main():
-    if len(sys.argv) > 1:
-        src = Path(sys.argv[1])
-    else:
-        src = Path(tempfile.mkdtemp()) / "omarchy"
-        subprocess.run(["git", "clone", "--quiet", "--depth", "1", REPO, str(src)], check=True)
-
+def short_commit(src):
     commit = subprocess.run(
         ["git", "-C", str(src), "rev-parse", "--short", "HEAD"], capture_output=True, text=True
     ).stdout.strip()
+    return commit or "unknown"
 
-    previews(sync(src))
-    (ROOT / "README.md").write_text(readme(commit or "unknown"))
+
+def main():
+    if len(sys.argv) == 3:
+        stills_src, intros_src = Path(sys.argv[1]), Path(sys.argv[2])
+    elif len(sys.argv) == 1:
+        tmp = Path(tempfile.mkdtemp())
+        stills_src, intros_src = tmp / "backgrounds", tmp / "intros"
+        for repo, dest in ((BACKGROUNDS_REPO, stills_src), (INTROS_REPO, intros_src)):
+            subprocess.run(["git", "clone", "--quiet", "--depth", "1", repo, str(dest)], check=True)
+    else:
+        sys.exit("Usage: sync.py [<omarchy-themes-backgrounds> <omarchy-themes-intros>]")
+
+    previews(sync(stills_src, intros_src))
+    commits = f"backgrounds `{short_commit(stills_src)}` and intros `{short_commit(intros_src)}`"
+    (ROOT / "README.md").write_text(readme(commits))
 
 
 if __name__ == "__main__":
