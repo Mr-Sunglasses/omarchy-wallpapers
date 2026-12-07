@@ -25,14 +25,18 @@ jobs:
       - name: Install Pillow
         run: pip install pillow
 
-      - name: Clone Omarchy
-        run: git clone --quiet --depth 1 https://github.com/omacom/omarchy "$RUNNER_TEMP/omarchy"
+      - name: Clone Omarchy's wallpapers
+        run: |
+          git clone --quiet --depth 1 https://github.com/omacom/omarchy-themes-backgrounds "$RUNNER_TEMP/backgrounds"
+          git clone --quiet --depth 1 https://github.com/omacom/omarchy-themes-intros "$RUNNER_TEMP/intros"
 
       - name: Sync wallpapers
         id: sync
         run: |
-          python sync.py "$RUNNER_TEMP/omarchy" | tee "$RUNNER_TEMP/changes.txt"
-          echo "commit=$(git -C "$RUNNER_TEMP/omarchy" rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+          set -o pipefail
+          python sync.py "$RUNNER_TEMP/backgrounds" "$RUNNER_TEMP/intros" | tee "$RUNNER_TEMP/changes.txt"
+          echo "backgrounds=$(git -C "$RUNNER_TEMP/backgrounds" rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+          echo "intros=$(git -C "$RUNNER_TEMP/intros" rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Commit changes
         run: |
@@ -45,7 +49,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           {
-            echo "Sync wallpapers from Omarchy ${{ steps.sync.outputs.commit }}"
+            echo "Sync wallpapers from Omarchy backgrounds ${{ steps.sync.outputs.backgrounds }}, intros ${{ steps.sync.outputs.intros }}"
             echo
             cat "$RUNNER_TEMP/changes.txt"
           } | git commit --quiet --file -
