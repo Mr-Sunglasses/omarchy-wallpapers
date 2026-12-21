@@ -2,7 +2,7 @@
 
 # Omarchy wallpapers
 
-All 101 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 28 intro animations.
+All 102 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 29 intro animations.
 
 </div>
 
@@ -95,9 +95,9 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <img src="nord/0-city-view.png" width="160" alt="Nord: 0-city-view.png"> <img src="nord/1-black-moon.jpg" width="160" alt="Nord: 1-black-moon.jpg"> <img src="nord/2-night-hawks.png" width="160" alt="Nord: 2-night-hawks.png"> <img src="nord/omarchy.png" width="160" alt="Nord: omarchy.png"><br>
 <sub>▶ Intros: [City View](nord/intros/0-city-view.mp4), [Black Moon](nord/intros/1-black-moon.mp4)</sub>
 
-**[Retro 82](retro-82)** <sub>9</sub><br>
-<img src="retro-82/1-in-the-groove.jpg" width="160" alt="Retro 82: 1-in-the-groove.jpg"> <img src="retro-82/2-dusk-guardian.jpg" width="160" alt="Retro 82: 2-dusk-guardian.jpg"> <img src="retro-82/3-glassy-lines.jpg" width="160" alt="Retro 82: 3-glassy-lines.jpg"> <img src="retro-82/4-gateway.jpg" width="160" alt="Retro 82: 4-gateway.jpg"> <img src="retro-82/5-zen-boat.jpg" width="160" alt="Retro 82: 5-zen-boat.jpg"> <img src="retro-82/6-abstract-pyramids.jpg" width="160" alt="Retro 82: 6-abstract-pyramids.jpg"> <img src="retro-82/7-the-journey.jpg" width="160" alt="Retro 82: 7-the-journey.jpg"> <img src="retro-82/8-glitter-glass.jpg" width="160" alt="Retro 82: 8-glitter-glass.jpg"> <img src="retro-82/omarchy.png" width="160" alt="Retro 82: omarchy.png"><br>
-<sub>▶ Intros: [In The Groove](retro-82/intros/1-in-the-groove.mp4)</sub>
+**[Retro 82](retro-82)** <sub>10</sub><br>
+<img src="retro-82/0-the-forgotten-boat.jpg" width="160" alt="Retro 82: 0-the-forgotten-boat.jpg"> <img src="retro-82/1-in-the-groove.jpg" width="160" alt="Retro 82: 1-in-the-groove.jpg"> <img src="retro-82/2-dusk-guardian.jpg" width="160" alt="Retro 82: 2-dusk-guardian.jpg"> <img src="retro-82/3-glassy-lines.jpg" width="160" alt="Retro 82: 3-glassy-lines.jpg"> <img src="retro-82/4-gateway.jpg" width="160" alt="Retro 82: 4-gateway.jpg"> <img src="retro-82/5-zen-boat.jpg" width="160" alt="Retro 82: 5-zen-boat.jpg"> <img src="retro-82/6-abstract-pyramids.jpg" width="160" alt="Retro 82: 6-abstract-pyramids.jpg"> <img src="retro-82/7-the-journey.jpg" width="160" alt="Retro 82: 7-the-journey.jpg"> <img src="retro-82/8-glitter-glass.jpg" width="160" alt="Retro 82: 8-glitter-glass.jpg"> <img src="retro-82/omarchy.png" width="160" alt="Retro 82: omarchy.png"><br>
+<sub>▶ Intros: [The Forgotten Boat](retro-82/intros/0-the-forgotten-boat.mp4), [In The Groove](retro-82/intros/1-in-the-groove.mp4)</sub>
 
 **[Ristretto](ristretto)** <sub>5</sub><br>
 <img src="ristretto/0-launch.png" width="160" alt="Ristretto: 0-launch.png"> <img src="ristretto/1-color-curves.jpg" width="160" alt="Ristretto: 1-color-curves.jpg"> <img src="ristretto/2-coffee-beans.jpg" width="160" alt="Ristretto: 2-coffee-beans.jpg"> <img src="ristretto/3-industrial-moon.jpg" width="160" alt="Ristretto: 3-industrial-moon.jpg"> <img src="ristretto/omarchy.png" width="160" alt="Ristretto: omarchy.png"><br>
@@ -131,7 +131,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `9296ce8` and intros `8d4535f`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `b9d9839` and intros `5931e43`.
 
 ## Credits
 
