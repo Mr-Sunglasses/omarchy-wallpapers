@@ -2,7 +2,7 @@
 
 # Omarchy wallpapers
 
-All 102 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 29 intro animations.
+All 101 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 29 intro animations.
 
 </div>
 
@@ -31,6 +31,10 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 ## Wallpapers
 
+**[Afterglow](afterglow)** <sub>6</sub><br>
+<img src="afterglow/0-the-forgotten-boat.jpg" width="160" alt="Afterglow: 0-the-forgotten-boat.jpg"> <img src="afterglow/1-the-whale.jpg" width="160" alt="Afterglow: 1-the-whale.jpg"> <img src="afterglow/2-the-glasshouse.jpg" width="160" alt="Afterglow: 2-the-glasshouse.jpg"> <img src="afterglow/3-the-canyon.jpg" width="160" alt="Afterglow: 3-the-canyon.jpg"> <img src="afterglow/4-the-observatory.jpg" width="160" alt="Afterglow: 4-the-observatory.jpg"> <img src="afterglow/omarchy.png" width="160" alt="Afterglow: omarchy.png"><br>
+<sub>▶ Intros: [The Forgotten Boat](afterglow/intros/0-the-forgotten-boat.mp4)</sub>
+
 **[Anduril Bluechip](anduril-bluechip)** <sub>3</sub><br>
 <img src="anduril-bluechip/1-fury.jpg" width="160" alt="Anduril Bluechip: 1-fury.jpg"> <img src="anduril-bluechip/2-old-glory.jpg" width="160" alt="Anduril Bluechip: 2-old-glory.jpg"> <img src="anduril-bluechip/3-mojave.jpg" width="160" alt="Anduril Bluechip: 3-mojave.jpg"><br>
 <sub>▶ Intros: [Fury](anduril-bluechip/intros/1-fury.mp4)</sub>
@@ -39,8 +43,8 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <img src="catppuccin/1-totoro.jpg" width="160" alt="Catppuccin Mocha: 1-totoro.jpg"> <img src="catppuccin/2-waves.png" width="160" alt="Catppuccin Mocha: 2-waves.png"> <img src="catppuccin/3-blue-eye.png" width="160" alt="Catppuccin Mocha: 3-blue-eye.png"> <img src="catppuccin/omarchy.png" width="160" alt="Catppuccin Mocha: omarchy.png"><br>
 <sub>▶ Intros: [Totoro](catppuccin/intros/1-totoro.mp4), [Waves](catppuccin/intros/2-waves.mp4), [Blue Eye](catppuccin/intros/3-blue-eye.mp4)</sub>
 
-**[Catppuccin Latte](catppuccin-latte)** <sub>2</sub><br>
-<img src="catppuccin-latte/1-color-fade.png" width="160" alt="Catppuccin Latte: 1-color-fade.png"> <img src="catppuccin-latte/omarchy.png" width="160" alt="Catppuccin Latte: omarchy.png"><br>
+**[Catppuccin Latte](catppuccin-latte)** <sub>5</sub><br>
+<img src="catppuccin-latte/1-color-fade.png" width="160" alt="Catppuccin Latte: 1-color-fade.png"> <img src="catppuccin-latte/2-cloud-cat.jpg" width="160" alt="Catppuccin Latte: 2-cloud-cat.jpg"> <img src="catppuccin-latte/3-windmill.jpg" width="160" alt="Catppuccin Latte: 3-windmill.jpg"> <img src="catppuccin-latte/4-origami-skies.jpg" width="160" alt="Catppuccin Latte: 4-origami-skies.jpg"> <img src="catppuccin-latte/omarchy.png" width="160" alt="Catppuccin Latte: omarchy.png"><br>
 <sub>▶ Intros: [Color Fade](catppuccin-latte/intros/1-color-fade.mp4)</sub>
 
 **[Ethereal](ethereal)** <sub>4</sub><br>
@@ -64,8 +68,8 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <sub>▶ Intros: [Synth Scape](hackerman/intros/1-synth-scape.mp4)</sub>
 
 **[Jade Horse](jade-horse)** <sub>4</sub><br>
-<img src="jade-horse/01-mountain-horses.jpg" width="160" alt="Jade Horse: 01-mountain-horses.jpg"> <img src="jade-horse/02-ink-horse.jpg" width="160" alt="Jade Horse: 02-ink-horse.jpg"> <img src="jade-horse/03-carved-jade-horse.jpg" width="160" alt="Jade Horse: 03-carved-jade-horse.jpg"> <img src="jade-horse/omarchy.png" width="160" alt="Jade Horse: omarchy.png"><br>
-<sub>▶ Intros: [Mountain Horses](jade-horse/intros/01-mountain-horses.mp4)</sub>
+<img src="jade-horse/01-carved-jade-horse.jpg" width="160" alt="Jade Horse: 01-carved-jade-horse.jpg"> <img src="jade-horse/02-mountain-horses.jpg" width="160" alt="Jade Horse: 02-mountain-horses.jpg"> <img src="jade-horse/03-ink-horse.jpg" width="160" alt="Jade Horse: 03-ink-horse.jpg"> <img src="jade-horse/omarchy.png" width="160" alt="Jade Horse: omarchy.png"><br>
+<sub>▶ Intros: [Carved Jade Horse](jade-horse/intros/01-carved-jade-horse.mp4), [Mountain Horses](jade-horse/intros/02-mountain-horses.mp4)</sub>
 
 **[Kanagawa](kanagawa)** <sub>2</sub><br>
 <img src="kanagawa/1-kanagawa.jpg" width="160" alt="Kanagawa: 1-kanagawa.jpg"> <img src="kanagawa/omarchy.png" width="160" alt="Kanagawa: omarchy.png"><br>
@@ -94,10 +98,6 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 **[Nord](nord)** <sub>4</sub><br>
 <img src="nord/0-city-view.png" width="160" alt="Nord: 0-city-view.png"> <img src="nord/1-black-moon.jpg" width="160" alt="Nord: 1-black-moon.jpg"> <img src="nord/2-night-hawks.png" width="160" alt="Nord: 2-night-hawks.png"> <img src="nord/omarchy.png" width="160" alt="Nord: omarchy.png"><br>
 <sub>▶ Intros: [City View](nord/intros/0-city-view.mp4), [Black Moon](nord/intros/1-black-moon.mp4)</sub>
-
-**[Retro 82](retro-82)** <sub>10</sub><br>
-<img src="retro-82/0-the-forgotten-boat.jpg" width="160" alt="Retro 82: 0-the-forgotten-boat.jpg"> <img src="retro-82/1-in-the-groove.jpg" width="160" alt="Retro 82: 1-in-the-groove.jpg"> <img src="retro-82/2-dusk-guardian.jpg" width="160" alt="Retro 82: 2-dusk-guardian.jpg"> <img src="retro-82/3-glassy-lines.jpg" width="160" alt="Retro 82: 3-glassy-lines.jpg"> <img src="retro-82/4-gateway.jpg" width="160" alt="Retro 82: 4-gateway.jpg"> <img src="retro-82/5-zen-boat.jpg" width="160" alt="Retro 82: 5-zen-boat.jpg"> <img src="retro-82/6-abstract-pyramids.jpg" width="160" alt="Retro 82: 6-abstract-pyramids.jpg"> <img src="retro-82/7-the-journey.jpg" width="160" alt="Retro 82: 7-the-journey.jpg"> <img src="retro-82/8-glitter-glass.jpg" width="160" alt="Retro 82: 8-glitter-glass.jpg"> <img src="retro-82/omarchy.png" width="160" alt="Retro 82: omarchy.png"><br>
-<sub>▶ Intros: [The Forgotten Boat](retro-82/intros/0-the-forgotten-boat.mp4), [In The Groove](retro-82/intros/1-in-the-groove.mp4)</sub>
 
 **[Ristretto](ristretto)** <sub>5</sub><br>
 <img src="ristretto/0-launch.png" width="160" alt="Ristretto: 0-launch.png"> <img src="ristretto/1-color-curves.jpg" width="160" alt="Ristretto: 1-color-curves.jpg"> <img src="ristretto/2-coffee-beans.jpg" width="160" alt="Ristretto: 2-coffee-beans.jpg"> <img src="ristretto/3-industrial-moon.jpg" width="160" alt="Ristretto: 3-industrial-moon.jpg"> <img src="ristretto/omarchy.png" width="160" alt="Ristretto: omarchy.png"><br>
@@ -131,7 +131,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `b9d9839` and intros `5931e43`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `d58faed` and intros `78c11ac`.
 
 ## Credits
 
