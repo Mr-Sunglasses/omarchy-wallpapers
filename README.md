@@ -2,7 +2,7 @@
 
 # Omarchy wallpapers
 
-All 87 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 22 intro animations.
+All 88 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 22 intro animations.
 
 </div>
 
@@ -43,8 +43,8 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <img src="catppuccin/1-totoro.jpg" width="160" alt="Catppuccin Mocha: 1-totoro.jpg"> <img src="catppuccin/2-waves.png" width="160" alt="Catppuccin Mocha: 2-waves.png"> <img src="catppuccin/3-blue-eye.png" width="160" alt="Catppuccin Mocha: 3-blue-eye.png"><br>
 <sub>▶ Intros: [Totoro](catppuccin/intros/1-totoro.mp4), [Waves](catppuccin/intros/2-waves.mp4), [Blue Eye](catppuccin/intros/3-blue-eye.mp4)</sub>
 
-**[Catppuccin Latte](catppuccin-latte)** <sub>4</sub><br>
-<img src="catppuccin-latte/1-color-fade.jpg" width="160" alt="Catppuccin Latte: 1-color-fade.jpg"> <img src="catppuccin-latte/2-cloud-cat.jpg" width="160" alt="Catppuccin Latte: 2-cloud-cat.jpg"> <img src="catppuccin-latte/3-windmill.jpg" width="160" alt="Catppuccin Latte: 3-windmill.jpg"> <img src="catppuccin-latte/4-origami-skies.jpg" width="160" alt="Catppuccin Latte: 4-origami-skies.jpg"><br>
+**[Catppuccin Latte](catppuccin-latte)** <sub>5</sub><br>
+<img src="catppuccin-latte/1-color-fade.jpg" width="160" alt="Catppuccin Latte: 1-color-fade.jpg"> <img src="catppuccin-latte/2-satin-ribbon.jpg" width="160" alt="Catppuccin Latte: 2-satin-ribbon.jpg"> <img src="catppuccin-latte/3-frosted-veils.jpg" width="160" alt="Catppuccin Latte: 3-frosted-veils.jpg"> <img src="catppuccin-latte/4-pastel-contours.jpg" width="160" alt="Catppuccin Latte: 4-pastel-contours.jpg"> <img src="catppuccin-latte/5-petal-bloom.jpg" width="160" alt="Catppuccin Latte: 5-petal-bloom.jpg"><br>
 <sub>▶ Intros: [Color Fade](catppuccin-latte/intros/1-color-fade.mp4)</sub>
 
 **[Ethereal](ethereal)** <sub>4</sub><br>
@@ -127,7 +127,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `c239daa` and intros `7e117a1`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `250bfc9` and intros `7e117a1`.
 
 ## Credits
 
