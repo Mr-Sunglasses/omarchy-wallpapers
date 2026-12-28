@@ -127,7 +127,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `250bfc9` and intros `7e117a1`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `2032be1` and intros `7e117a1`.
 
 ## Credits
 
