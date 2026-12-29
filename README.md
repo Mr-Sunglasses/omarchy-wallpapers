@@ -2,7 +2,7 @@
 
 # Omarchy wallpapers
 
-All 88 wallpapers from the 24 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 22 intro animations.
+All 102 wallpapers from the 29 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 22 intro animations.
 
 </div>
 
@@ -96,6 +96,21 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <img src="nord/0-city-view.png" width="160" alt="Nord: 0-city-view.png"> <img src="nord/1-rooftop-view.jpg" width="160" alt="Nord: 1-rooftop-view.jpg"> <img src="nord/2-station-platform.jpg" width="160" alt="Nord: 2-station-platform.jpg"><br>
 <sub>▶ Intros: [City View](nord/intros/0-city-view.mp4)</sub>
 
+**[Omac Os 9](omac-os-9)** <sub>6</sub><br>
+<img src="omac-os-9/1-lavender.png" width="160" alt="Omac Os 9: 1-lavender.png"> <img src="omac-os-9/2-dusk.jpg" width="160" alt="Omac Os 9: 2-dusk.jpg"> <img src="omac-os-9/3-fog.jpg" width="160" alt="Omac Os 9: 3-fog.jpg"> <img src="omac-os-9/4-platinum-blue.png" width="160" alt="Omac Os 9: 4-platinum-blue.png"> <img src="omac-os-9/5-platinum-grid.png" width="160" alt="Omac Os 9: 5-platinum-grid.png"> <img src="omac-os-9/6-bondi-twill.png" width="160" alt="Omac Os 9: 6-bondi-twill.png">
+
+**[Omac Os X](omac-os-x)** <sub>4</sub><br>
+<img src="omac-os-x/1-toothpaste.jpg" width="160" alt="Omac Os X: 1-toothpaste.jpg"> <img src="omac-os-x/2-gel.jpg" width="160" alt="Omac Os X: 2-gel.jpg"> <img src="omac-os-x/3-water.jpg" width="160" alt="Omac Os X: 3-water.jpg"> <img src="omac-os-x/4-gradient.png" width="160" alt="Omac Os X: 4-gradient.png">
+
+**[Omadore 64](omadore-64)** <sub>2</sub><br>
+<img src="omadore-64/1-ready.png" width="160" alt="Omadore 64: 1-ready.png"> <img src="omadore-64/2-ten-print.png" width="160" alt="Omadore 64: 2-ten-print.png">
+
+**[Omarchy 95](omarchy-95)** <sub>1</sub><br>
+<img src="omarchy-95/1-teal.png" width="160" alt="Omarchy 95: 1-teal.png">
+
+**[Omiga Workbench](omiga-workbench)** <sub>1</sub><br>
+<img src="omiga-workbench/1-blue.png" width="160" alt="Omiga Workbench: 1-blue.png">
+
 **[Ristretto](ristretto)** <sub>3</sub><br>
 <img src="ristretto/0-launch.png" width="160" alt="Ristretto: 0-launch.png"> <img src="ristretto/1-color-curves.jpg" width="160" alt="Ristretto: 1-color-curves.jpg"> <img src="ristretto/3-industrial-moon.jpg" width="160" alt="Ristretto: 3-industrial-moon.jpg"><br>
 <sub>▶ Intros: [Launch](ristretto/intros/0-launch.mp4)</sub>
@@ -127,7 +142,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `2032be1` and intros `7e117a1`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `dd7df77` and intros `7e117a1`.
 
 ## Credits
 
