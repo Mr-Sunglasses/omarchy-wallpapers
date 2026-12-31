@@ -2,7 +2,7 @@
 
 # Omarchy wallpapers
 
-All 102 wallpapers from the 29 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 22 intro animations.
+All 125 wallpapers from the 31 [Omarchy](https://github.com/omacom/omarchy) themes, in one folder per theme, and their 21 intro animations.
 
 </div>
 
@@ -39,6 +39,9 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 <img src="anduril-bluechip/1-fury.jpg" width="160" alt="Anduril Bluechip: 1-fury.jpg"> <img src="anduril-bluechip/2-old-glory.jpg" width="160" alt="Anduril Bluechip: 2-old-glory.jpg"> <img src="anduril-bluechip/3-mojave.jpg" width="160" alt="Anduril Bluechip: 3-mojave.jpg"><br>
 <sub>▶ Intros: [Fury](anduril-bluechip/intros/1-fury.mp4)</sub>
 
+**[Bound](bound)** <sub>7</sub><br>
+<img src="bound/1-bound.jpg" width="160" alt="Bound: 1-bound.jpg"> <img src="bound/2-fox.jpg" width="160" alt="Bound: 2-fox.jpg"> <img src="bound/3-trout.jpg" width="160" alt="Bound: 3-trout.jpg"> <img src="bound/4-heron.jpg" width="160" alt="Bound: 4-heron.jpg"> <img src="bound/5-night.jpg" width="160" alt="Bound: 5-night.jpg"> <img src="bound/6-hills.jpg" width="160" alt="Bound: 6-hills.jpg"> <img src="bound/7-owl.jpg" width="160" alt="Bound: 7-owl.jpg">
+
 **[Catppuccin Mocha](catppuccin)** <sub>3</sub><br>
 <img src="catppuccin/1-totoro.jpg" width="160" alt="Catppuccin Mocha: 1-totoro.jpg"> <img src="catppuccin/2-waves.png" width="160" alt="Catppuccin Mocha: 2-waves.png"> <img src="catppuccin/3-blue-eye.png" width="160" alt="Catppuccin Mocha: 3-blue-eye.png"><br>
 <sub>▶ Intros: [Totoro](catppuccin/intros/1-totoro.mp4), [Waves](catppuccin/intros/2-waves.mp4), [Blue Eye](catppuccin/intros/3-blue-eye.mp4)</sub>
@@ -56,6 +59,9 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 **[Flexoki Light](flexoki-light)** <sub>3</sub><br>
 <img src="flexoki-light/1-ink-orbit.jpg" width="160" alt="Flexoki Light: 1-ink-orbit.jpg"> <img src="flexoki-light/2-arch-horizon.jpg" width="160" alt="Flexoki Light: 2-arch-horizon.jpg"> <img src="flexoki-light/3-prism-eclipse.jpg" width="160" alt="Flexoki Light: 3-prism-eclipse.jpg">
+
+**[Giants](giants)** <sub>12</sub><br>
+<img src="giants/01-alan-turing.jpg" width="160" alt="Giants: 01-alan-turing.jpg"> <img src="giants/02-claude-shannon.jpg" width="160" alt="Giants: 02-claude-shannon.jpg"> <img src="giants/03-john-von-neumann.jpg" width="160" alt="Giants: 03-john-von-neumann.jpg"> <img src="giants/04-grace-hopper.jpg" width="160" alt="Giants: 04-grace-hopper.jpg"> <img src="giants/05-frances-allen.jpg" width="160" alt="Giants: 05-frances-allen.jpg"> <img src="giants/06-john-mccarthy.jpg" width="160" alt="Giants: 06-john-mccarthy.jpg"> <img src="giants/07-edsger-dijkstra.jpg" width="160" alt="Giants: 07-edsger-dijkstra.jpg"> <img src="giants/08-tony-hoare.jpg" width="160" alt="Giants: 08-tony-hoare.jpg"> <img src="giants/09-donald-knuth.jpg" width="160" alt="Giants: 09-donald-knuth.jpg"> <img src="giants/10-edgar-codd.jpg" width="160" alt="Giants: 10-edgar-codd.jpg"> <img src="giants/11-ken-thompson.jpg" width="160" alt="Giants: 11-ken-thompson.jpg"> <img src="giants/12-dennis-ritchie.jpg" width="160" alt="Giants: 12-dennis-ritchie.jpg">
 
 **[Gruvbox](gruvbox)** <sub>5</sub><br>
 <img src="gruvbox/1-the-backwater.jpg" width="160" alt="Gruvbox: 1-the-backwater.jpg"> <img src="gruvbox/2-rain-in-an-oak-forest.jpg" width="160" alt="Gruvbox: 2-rain-in-an-oak-forest.jpg"> <img src="gruvbox/3-ordrup-krat.jpg" width="160" alt="Gruvbox: 3-ordrup-krat.jpg"> <img src="gruvbox/4-february-fill-dyke.jpg" width="160" alt="Gruvbox: 4-february-fill-dyke.jpg"> <img src="gruvbox/5-november-morning.jpg" width="160" alt="Gruvbox: 5-november-morning.jpg"><br>
@@ -111,9 +117,8 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 **[Omiga Workbench](omiga-workbench)** <sub>1</sub><br>
 <img src="omiga-workbench/1-blue.png" width="160" alt="Omiga Workbench: 1-blue.png">
 
-**[Ristretto](ristretto)** <sub>3</sub><br>
-<img src="ristretto/0-launch.png" width="160" alt="Ristretto: 0-launch.png"> <img src="ristretto/1-color-curves.jpg" width="160" alt="Ristretto: 1-color-curves.jpg"> <img src="ristretto/3-industrial-moon.jpg" width="160" alt="Ristretto: 3-industrial-moon.jpg"><br>
-<sub>▶ Intros: [Launch](ristretto/intros/0-launch.mp4)</sub>
+**[Ristretto](ristretto)** <sub>7</sub><br>
+<img src="ristretto/1-sunup.png" width="160" alt="Ristretto: 1-sunup.png"> <img src="ristretto/2-switchback.png" width="160" alt="Ristretto: 2-switchback.png"> <img src="ristretto/3-loop.png" width="160" alt="Ristretto: 3-loop.png"> <img src="ristretto/4-foothills.png" width="160" alt="Ristretto: 4-foothills.png"> <img src="ristretto/5-round-the-bend.png" width="160" alt="Ristretto: 5-round-the-bend.png"> <img src="ristretto/6-moonrise.png" width="160" alt="Ristretto: 6-moonrise.png"> <img src="ristretto/7-ripple.png" width="160" alt="Ristretto: 7-ripple.png">
 
 **[Rose Pine Dawn](rose-pine)** <sub>5</sub><br>
 <img src="rose-pine/1-misty-mountain-valley.jpg" width="160" alt="Rose Pine Dawn: 1-misty-mountain-valley.jpg"> <img src="rose-pine/2-pine-rose-canopy.jpg" width="160" alt="Rose Pine Dawn: 2-pine-rose-canopy.jpg"> <img src="rose-pine/3-dawn-lake-boats.jpg" width="160" alt="Rose Pine Dawn: 3-dawn-lake-boats.jpg"> <img src="rose-pine/4-morning-cranes.jpg" width="160" alt="Rose Pine Dawn: 4-morning-cranes.jpg"> <img src="rose-pine/5-koi-lotus-pond.jpg" width="160" alt="Rose Pine Dawn: 5-koi-lotus-pond.jpg">
@@ -142,7 +147,7 @@ Some wallpapers come with a short animation that plays into them, in the theme's
 
 This repo copies Omarchy's wallpapers automatically every day, so please don't add or change pictures here. To suggest a wallpaper, contribute it to [Omarchy](https://github.com/omacom/omarchy) and it will show up here after the next sync.
 
-The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `dd7df77` and intros `7e117a1`.
+The sync is [`sync.py`](sync.py), run daily by a [GitHub Action](.github/workflows/sync.yml). It also converts Omarchy's WebP files to JPEG or PNG so they open anywhere, copies the intro animations as they are, and keeps a small preview of each wallpaper in `.previews/`. Omarchy ships them from [omarchy-themes-backgrounds](https://github.com/omacom/omarchy-themes-backgrounds) and [omarchy-themes-intros](https://github.com/omacom/omarchy-themes-intros); last synced from backgrounds `adcd8a0` and intros `b4e4d97`.
 
 ## Credits
 
